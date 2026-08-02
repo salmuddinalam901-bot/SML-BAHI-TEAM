@@ -537,7 +537,7 @@ KEYRING_FILE  = DIRS["data"] / "keyring.json"   # tiny local cache only
 # ┌──────────────────────────────────────────────────────────────┐
 # │  BOT TOKEN  add karo.   ││
 # └──────────────────────────────────────────────────────────────┘
-BOT_TOKEN_HARDCODED = "8830269157:AAHLxjvn8hhGijbo5nBdIYLiU0NGDxISEPY"   # ← ADD BOT TOKEN
+TELEGRAM BOT TOKEN= "8940136271:AAHozNCcqUmkzurUkUDgehPOXrJ_xlnMQks"   # ← ADD BOT TOKEN
 TOKEN = (
     os.environ.get("BOT_TOKEN")
     or os.environ.get("MAIN_BOT_TOKEN")
