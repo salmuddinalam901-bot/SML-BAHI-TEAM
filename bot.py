@@ -542,7 +542,6 @@ TOKEN = (
     os.environ.get("BOT_TOKEN")
     or os.environ.get("MAIN_BOT_TOKEN")
     or os.environ.get("TELEGRAM_BOT_TOKEN")
-    or BOT_TOKEN_HARDCODED
     or ""
 ).strip()
 try:
